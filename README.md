@@ -2,7 +2,7 @@
 
 > AgentDesk — Free agentic AI dashboard for planning, simulating and approving agent work (Free · Pro ₹499 enquiry)
 
-🚀 **Live Production App:** [Launch AgentDesk](https://agentdesk.productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://agentdesk.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
