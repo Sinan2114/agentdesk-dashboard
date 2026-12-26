@@ -5,9 +5,17 @@
 🚀 **Live Interactive Demo:** [Launch App](https://agentdesk.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
+![AgentDesk preview showing the task planner, multi-agent team simulator and approval queue](docs/agentdesk-preview.svg)
+
 ## Overview
 
 AgentDesk is an original, free web dashboard that brings the useful patterns of agentic AI tools into one place: turn a goal into agent steps, simulate a multi-agent team, list scheduled routines and connectors, build a research brief, and keep an approval queue so nothing external happens without a human yes. It does not copy any proprietary product, bypass any service's limits, or access anyone's accounts — everything runs locally in your browser.
+
+## What to try first
+
+1. Enter a goal in the Task Planner and build an agent plan with owners, deadlines and approval points.
+2. Run the Multi-Agent Team Simulator to see how Researcher, Planner, Writer, Reviewer and Operator roles hand work to each other.
+3. Add an action to the Approval Queue, then approve or reject it locally. Nothing is sent or published.
 
 ## Key Capabilities
 
@@ -42,7 +50,6 @@ Free dashboard. Enquiry only: AgentDesk Pro is listed at ₹499, but online paym
 
 MIT — see `LICENSE`.
 
-
 ## Examples
 
 - Turn a goal into planner steps with suggested tools, a schedule and approval points.
@@ -51,4 +58,4 @@ MIT — see `LICENSE`.
 
 ## Contributing
 
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening an issue or pull request. Questions and feature ideas belong in Discussions (once enabled); bugs belong in Issues with steps to reproduce.
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening an issue or pull request. Questions, use cases and feature ideas belong in [Discussions](https://github.com/roneemedhi/agentdesk-dashboard/discussions); bugs belong in Issues with steps to reproduce.
