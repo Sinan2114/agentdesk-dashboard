@@ -41,3 +41,14 @@ Free dashboard. Enquiry only: AgentDesk Pro is listed at ₹499, but online paym
 ## Licence
 
 MIT — see `LICENSE`.
+
+
+## Examples
+
+- Turn a goal into planner steps with suggested tools, a schedule and approval points.
+- Simulate a Researcher, Planner, Writer, Reviewer and Operator team and review the run log before approving anything.
+- Build a research brief with sources to check, an outline and a deliverable checklist.
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening an issue or pull request. Questions and feature ideas belong in Discussions (once enabled); bugs belong in Issues with steps to reproduce.
