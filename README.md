@@ -7,6 +7,8 @@ Your agent can draft the message in seconds. The harder question is who says yes
 🚀 **Live Interactive Demo:** [Launch App](https://agentdesk.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
+If this helps your work, a star helps other builders find it.
+
 ![AgentDesk home screen, Agents in orbit, You hold the keys, with the agent team orbit diagram and approval navigation](docs/preview-desktop.jpg)
 
 ## Who it is for
@@ -50,4 +52,4 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE)
