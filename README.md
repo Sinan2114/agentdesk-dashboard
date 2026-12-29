@@ -11,6 +11,8 @@ If this helps your work, a star helps other builders find it.
 
 ![AgentDesk home screen, Agents in orbit, You hold the keys, with the agent team orbit diagram and approval navigation](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Founders, product leaders and operators who want to plan agent work, see how a small agent team would hand it over, and approve or reject each external action themselves.
