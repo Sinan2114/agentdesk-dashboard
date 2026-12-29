@@ -32,21 +32,49 @@ Founders, product leaders and operators who want to plan agent work, see how a s
 2. Run the Multi-Agent Team Simulator and watch the five roles hand work to each other.
 3. Add an action to the Approval Queue, then approve or reject it locally. Nothing is sent or published.
 
+## How approval works
+
+```mermaid
+flowchart LR
+    A[Agent drafts action] --> B[Approval Queue]
+    B --> C{Human decision}
+    C -->|Approve| D[Action can proceed]
+    C -->|Reject| E[Action stops]
+    C -->|Edit| A
+    D --> F[Result recorded locally]
+    E --> F
+```
+
+In this demo the decision and result stay in your browser. Nothing is sent, published or charged.
+
 ## Status
 
 Free dashboard, runs locally in your browser, no account needed. AgentDesk Pro is listed at ₹499, enquiry only, with no payment link in the app. Enquire via [productbyronee.me](https://productbyronee.me).
 
-## Run locally
+## Run locally in under 3 minutes
 
 ```bash
+git clone https://github.com/roneemedhi/agentdesk-dashboard.git
+cd agentdesk-dashboard
 npm install
 npm run dev
-npm run build   # outputs dist/
+```
+
+Then open the local URL Vite prints. Production build:
+
+```bash
+npm run build
 ```
 
 ## Tech stack
 
 Vite, vanilla JavaScript and CSS. Responsive, dark and light themes. Deployed on Cloudflare Pages at agentdesk.productbyronee.me.
+
+## Contributor start here
+
+New here? Start with a good first issue, keep the change small, and describe how you tested it. Maintainer review target is 1 working day. Please do not commit secrets, API keys, personal data or real customer examples. Fictional examples are welcome and should be labelled fictional.
+
+Good first areas: keyboard focus, empty states, Markdown export, reduced motion, accessible names and approval scenario docs.
 
 ## Contributing
 
